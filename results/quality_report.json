@@ -1,0 +1,22 @@
+{
+  "n": 2284,
+  "start": "1958-03-29",
+  "end": "2001-12-29",
+  "missing": 59,
+  "missing_pct": 2.58,
+  "gap_lengths": {
+    "1": 14,
+    "2": 2,
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "8": 1,
+    "18": 1
+  },
+  "longest_gap": 18,
+  "longest_gap_start": "1964-01-25",
+  "duplicated_index": 0,
+  "irregular_steps": 0,
+  "out_of_range": 0,
+  "robust_outliers": 0
+}
